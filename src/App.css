@@ -832,3 +832,17 @@ html {
     transform: translateY(-10px);
   }
 }
+/* Error popup */
+.error-popup {
+  margin-top: 1rem;
+  background: #f8d7da;
+  color: #721c24;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  animation:
+    fadeIn 0.5s ease-out,
+    fadeOut 0.5s ease-in 3.5s forwards;
+  border: 2px solid #f5c6cb;
+}
