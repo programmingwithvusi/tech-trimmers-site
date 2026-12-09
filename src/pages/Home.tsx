@@ -18,23 +18,6 @@ export default function Home() {
           <p>
             Name: <span className="highlight">Levious Vusi Dhlamini</span>
           </p>
-          <p>
-            Student Number: <span className="highlight">36831263</span>
-          </p>
-        </div>
-
-        {/* Buttons */}
-        <div className="button-group">
-          <a href="/TechTrimmers.pdf" download className="download-btn">
-            📥 Download PDF Citation Document
-          </a>
-          <a
-            href="/ViewMarkedAssignment.pdf"
-            download
-            className="download-btn citation-btn"
-          >
-            📥 Download PDF Feedback Document
-          </a>
         </div>
 
         {/* Footer */}
