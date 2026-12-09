@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Keep documents out of the public site by default: anything in public/ is downloadable by anyone.
+# Assignment PDFs carried a student number. To publish a PDF on purpose, check it first, then `git add -f`.
+public/**/*.pdf

@@ -11,9 +11,6 @@ export default function About() {
         <p className="details">
           Created by <span className="highlight">Levious Vusi Dhlamini</span>
         </p>
-        <p className="details">
-          Student Number: <span className="highlight">[removed]</span>
-        </p>
 
         {/* Mission statement */}
         <div className="highlight-box">
